@@ -9,3 +9,6 @@ Remember the Milk
 * Search
 * Bonus: Autocomplete SmartAdd of task properties
 * Bonus: Subtasks
+
+Create a home page
+Create a signup page that will redirect upon success 
