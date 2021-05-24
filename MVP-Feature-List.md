@@ -24,10 +24,10 @@
 * Logged in users can search for keyword/phrases, tags, lists
 
 
+# Production README
 
 
-
-# Bonus:
+# Bonus Features:
 * Implement time?
 * Add pre-made todos curated by website
 * Friends have access to friends todos - share tags/lists
