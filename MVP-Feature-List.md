@@ -28,6 +28,7 @@
 
 
 # Bonus Features:
+* Logged in users can search for other users lists
 * Implement time?
 * Add pre-made todos curated by website
 * Friends have access to friends todos - share tags/lists
