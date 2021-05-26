@@ -23,3 +23,22 @@
   * When I'm on either the /signup or /login pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user
        * So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+# Log out
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  * While on any page of the site:
+    * I can log out of my account and be redirected to the log in page
+      * So I can easily log out and keep my information secure.
+
+# Tasks
+## Create Tasks
+* As a logged in user, I want to be able to post a new task/todo.
+  * When I'm on the /new-task page:
+    * I can write and submit my task to my todos list.
+      * So I can organize and keep track of my todos.
+
+## Viewing Tasks
+* As a logged in user, I want to be able to view lists of tasks/todos
+  
+
+
