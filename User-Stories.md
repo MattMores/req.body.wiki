@@ -39,6 +39,28 @@
 
 ## Viewing Tasks
 * As a logged in user, I want to be able to view lists of tasks/todos
-  
+  * When I'm on the /mytasks page:
+    * I can view a full list of my tasks for the selected day or a full weeks view
+      * So I can keep track of and organize tasks/todos for myself.
+
+  * When I'm on the /tasks page:
+    * As a logged out user, I want to be able to see the todo lists of others
+      * I can view the most recent todos from others
+       * So I can read the tasks/todos of others.
+
+## Updating tasks
+* As a logged in user, I want to be able to update my tasks/todos
+  * When I'm on the /mytasks page or the /tasks page:
+    * I can click "edit" to make permanent changes to my tasks/todos
+      * So I can manipulate my tasks/todos or fix errors for accuracy.
+    * I can click "complete" to mark the task/todo as complete, the task will be marked as complete, and appear in my "completed tasks" list.
+      * So I can keep track of the tasks I've completed and track my progress.
+
+## Delete tasks
+* As a logged in user, I want to be able to delete my tasks/todos, my tasks list(s), and my tags
+  * I can click "delete" on a task, a list, or a tags
+    * So I can clear unwanted tasks or remove lists, tags, and tasks that are no longer needed.
+
+
 
 
