@@ -63,4 +63,6 @@
 
 
 
-
+# Search
+* As a logged in or logged out user, I want to be able to search keywords, lists, or tags to find todos/tasks or people
+  * So I can find particular todos/tasks or view the tasks of my friends and strangers.
