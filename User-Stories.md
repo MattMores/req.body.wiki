@@ -65,4 +65,5 @@
 
 # Search
 * As a logged in or logged out user, I want to be able to search keywords, lists, or tags to find todos/tasks or people
+  * I can enter input into a easy to find search field from any page and search all tasks/todos
   * So I can find particular todos/tasks or view the tasks of my friends and strangers.
