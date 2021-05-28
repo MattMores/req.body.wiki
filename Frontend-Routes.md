@@ -5,13 +5,13 @@ This page displays a log in form
 * GET /login
 * POST /login
 
-# /signup
+# `/signup`
 This page displays a signup form.
 ## Sign up page
 * GET /signup
 * POST /signup
 
-# /mytasks
+# `/mytasks`
 This page displays your tasks for the day (in order) as well as a navigation bar with a search function and logout buttons. Display user tasks for the day, create new tasks, edit tasks, delete tasks
 * GET /mytasks
 * POST /mytasks
@@ -19,7 +19,7 @@ This page displays your tasks for the day (in order) as well as a navigation bar
 * DELETE /mytasks/:id
 
 
-# /lists
+# `/lists`
 This page displays a lists of your lists (categories). If you click on a list, you can see the tasks associated with that list.
 * GET /lists
 * GET /lists/:id
@@ -27,7 +27,7 @@ This page displays a lists of your lists (categories). If you click on a list, y
 * PUT /lists/:id
 * DELETE /lists/:id
 
-# /profile
+# `/profile`
 This page will display information about the user, such as completed tasks, followers/following, (bio), username, (recently completed tasks?)
 * GET /profile/:id
 * PUT /profile/:id
@@ -36,7 +36,7 @@ This page will display information about the user, such as completed tasks, foll
 * PUT /profile/followers
 * PUT /profile/following
 
-# /tasks
+# `/tasks`
 This page will display public tasks from strangers or people you're following. You can also click on a particular task to view the single task.
 * GET /tasks
 * GET /tasks/:id 
