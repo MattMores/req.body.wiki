@@ -3,7 +3,6 @@
   * When I'm on the /signup page:
   * I would like to be able to input my email, first name, last name and password into a user friendly form.
   * I would like the website to log me in upon successful completion of the sign-up form and redirect me to my profile/start page so I can begin using the app.
-
   * If I enter invalid data into the sign-up form:
   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (minus my password).
   * So that I can conveniently try again without needing to refill the entire form.
