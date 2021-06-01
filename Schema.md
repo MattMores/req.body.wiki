@@ -1,1 +1,1 @@
-[[file:///C:/Users/skinz/Downloads/popOff%20(1).png]]
+[file:///C:/Users/skinz/Downloads/popOff%20(1).png]
