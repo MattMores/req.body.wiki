@@ -41,7 +41,6 @@
   * When I'm on the /mytasks page:
   * I can view a full list of my tasks for the selected day or a full weeks view
   * So I can keep track of and organize tasks/todos for myself.
-
   * When I'm on the /tasks page:
   * As a logged out user, I want to be able to see the todo lists of others
   * I can view the most recent todos from others
