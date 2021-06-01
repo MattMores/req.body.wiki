@@ -15,9 +15,12 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/tasks/`
 
 ## Followers/following (Bonus)
+
 * A logged in user can follow/unfollow a user without having caused a refresh/redirect
   * `PUT /api/users/:id`
 
 ## Profile (Bonus)
+
 * a logged-in user can edit/(delete) their profile page without causing a refresh/redirect
   * `PUT /api/users/:id`
+  * `DELETE /api/users/:id`
