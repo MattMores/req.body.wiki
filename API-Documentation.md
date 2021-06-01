@@ -5,14 +5,14 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Tasks/To-do
 
 * A logged-in user may add/edit/delete their own tasks/todos, removing it from the list of visible tasks without causing a refresh/redirect.
-  * `POST /api/tasks/`
+  * `POST /api/tasks`
   * `DELETE /api/tasks/:id`
 
 ## Generate Random Task
 
 * A logged-in user may request a randomly generated task from their own tasks/tasks available with the (true) public attribute without causing a refresh/redirect.
   * `GET /api/tasks/:id`
-  * `POST /api/tasks/`
+  * `POST /api/tasks`
 
 ## Followers/Following (Bonus)
 
