@@ -12,7 +12,6 @@
   * When I'm on the /login page:
   * I would like to be able to input my email and password into a user friendly form.
   * I would like the website to log me in upon successful completion of the log in form and redirect me to my profile/start page so I can begin using the app.
-
   * If I enter invalid data into the log in form:
   * So that I can conveniently try again without needing to refill the entire form.
 
