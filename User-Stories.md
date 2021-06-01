@@ -43,9 +43,9 @@
   * So I can keep track of and organize tasks/todos for myself.
 
   * When I'm on the /tasks page:
-    * As a logged out user, I want to be able to see the todo lists of others
-    * I can view the most recent todos from others
-    * So I can read the tasks/todos of others.
+  * As a logged out user, I want to be able to see the todo lists of others
+  * I can view the most recent todos from others
+  * So I can read the tasks/todos of others.
 
 ## Updating tasks
 * As a logged in user, I want to be able to update my tasks/todos
